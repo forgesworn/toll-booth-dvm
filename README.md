@@ -6,6 +6,8 @@
 
 Expose any [toll-booth](https://github.com/forgesworn/toll-booth)-gated HTTP API as a [NIP-90](https://github.com/nostr-protocol/nips/blob/master/90.md) Data Vending Machine on Nostr.
 
+**Needs:** Node.js 22+. Nostr relays, a Nostr key and a toll-booth endpoint you run; it relays Lightning invoices and holds no funds.
+
 Clients send kind 5800 job requests over Nostr. The DVM proxies them to your toll-booth endpoint, relays the Lightning invoice, and publishes the result as kind 6800 — without ever holding funds.
 
 ## Install

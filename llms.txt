@@ -6,6 +6,8 @@
 > library that bridges any toll-booth-gated API to Nostr as a Data Vending
 > Machine (DVM).
 
+Needs: Node.js 22+. Nostr relays, a Nostr key and a toll-booth endpoint you run; it relays Lightning invoices and holds no funds.
+
 Operators who already gate their APIs with toll-booth can expose them to Nostr
 clients with two function calls: `announce` (publish a NIP-89 discovery event)
 and `serve` (start the relay loop). The DVM handles the full L402 payment flow,
